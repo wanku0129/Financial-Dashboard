@@ -1,0 +1,1907 @@
+{
+  "incomeRecords": [
+    {
+      "id": "1772869354856",
+      "date": "2026-03-03",
+      "name": "03.03 币安邀请 8u",
+      "amount": 56,
+      "originalAmount": 8,
+      "currency": "USD"
+    },
+    {
+      "id": "1772176377812_155_r3ubnisqb",
+      "date": "2025-12-01",
+      "name": "12.1 okx分润",
+      "amount": 350,
+      "originalAmount": 350,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_154_k5mx1uuyb",
+      "date": "2025-11-26",
+      "name": "11.26 okx分润3300",
+      "amount": 3300,
+      "originalAmount": 3300,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_153_i00wih1w4",
+      "date": "2025-11-16",
+      "name": "11.16 okx分润818",
+      "amount": 818,
+      "originalAmount": 818,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_151_12cl0d79n",
+      "date": "2025-11-15",
+      "name": "11.15 okx分润+返佣",
+      "amount": 1245,
+      "originalAmount": 1245,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_152_3m49owoaf",
+      "date": "2025-11-15",
+      "name": "11.15 bn脚本",
+      "amount": 300,
+      "originalAmount": 300,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_150_gkajkrf27",
+      "date": "2025-11-09",
+      "name": "11.9 币安脚本100",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_147_w7ied9put",
+      "date": "2025-11-06",
+      "name": "11.6 okx交易返佣",
+      "amount": 1108,
+      "originalAmount": 1108,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_148_d20n74yrw",
+      "date": "2025-11-06",
+      "name": "11.5 okx邀请 600",
+      "amount": 600,
+      "originalAmount": 600,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_149_pjnlbxxc6",
+      "date": "2025-11-06",
+      "name": "11.6 币安脚本788",
+      "amount": 788,
+      "originalAmount": 788,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_145_0payuwgsl",
+      "date": "2025-11-02",
+      "name": "11.2 币安脚本",
+      "amount": 311,
+      "originalAmount": 311,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_146_9sudogubq",
+      "date": "2025-11-02",
+      "name": "11.2 steam道具售卖 680",
+      "amount": 680,
+      "originalAmount": 680,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_144_5zose58c3",
+      "date": "2025-11-01",
+      "name": "11.1 币安脚本 470",
+      "amount": 470,
+      "originalAmount": 470,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_142_s28o1k688",
+      "date": "2025-10-31",
+      "name": "10.31 币安脚本 620",
+      "amount": 620,
+      "originalAmount": 620,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_143_hw36c14sh",
+      "date": "2025-10-31",
+      "name": "10.31 币安脚本 470",
+      "amount": 470,
+      "originalAmount": 470,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_141_jmq1qy19d",
+      "date": "2025-10-30",
+      "name": "10.30 币安脚本 1100",
+      "amount": 1100,
+      "originalAmount": 1100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_140_4ajfy6qg2",
+      "date": "2025-10-28",
+      "name": "10.28 币安脚本 1800",
+      "amount": 1800,
+      "originalAmount": 1800,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_139_4ufs9ykcl",
+      "date": "2025-10-22",
+      "name": "10.22 币安脚本 5756",
+      "amount": 3741,
+      "originalAmount": 3741,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_138_9e8f3u9f0",
+      "date": "2025-10-19",
+      "name": "10.19 币安booster bas 64u",
+      "amount": 450,
+      "originalAmount": 450,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_137_nzxheopl4",
+      "date": "2025-10-16",
+      "name": "10.16 by新号体验金",
+      "amount": 130,
+      "originalAmount": 130,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_134_xlpgg3hj9",
+      "date": "2025-10-15",
+      "name": "10.15 币安alpha 488+88",
+      "amount": 576,
+      "originalAmount": 576,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_135_63aa7hob1",
+      "date": "2025-10-15",
+      "name": "10.15 by带车 130u",
+      "amount": 916,
+      "originalAmount": 916,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_136_wqce4nall",
+      "date": "2025-10-15",
+      "name": "10.15 币安yb打新",
+      "amount": 1042,
+      "originalAmount": 1042,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_132_o6tus8h1p",
+      "date": "2025-10-10",
+      "name": "10.10 币安wal 54.5u",
+      "amount": 385,
+      "originalAmount": 385,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_133_5lks3xsmj",
+      "date": "2025-10-10",
+      "name": "10.10 币安刷积分脚本1534",
+      "amount": 1534,
+      "originalAmount": 1534,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_130_7myejywu7",
+      "date": "2025-10-09",
+      "name": "10.9 币安积分带车 100",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_131_acy2iqy1v",
+      "date": "2025-10-09",
+      "name": "10.9 币安积分带车 100",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_128_hk0ihy2s3",
+      "date": "2025-10-08",
+      "name": "10.8 币安slx 47u",
+      "amount": 333,
+      "originalAmount": 333,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_129_1n91ribs9",
+      "date": "2025-10-08",
+      "name": "10.8 bycard代刷66",
+      "amount": 66,
+      "originalAmount": 66,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_125_pp3szfp6m",
+      "date": "2025-10-07",
+      "name": "10.7 币安alpha lyn 31u",
+      "amount": 225,
+      "originalAmount": 225,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_126_gf1vuvt3a",
+      "date": "2025-10-07",
+      "name": "10.7 by活动 20u",
+      "amount": 140,
+      "originalAmount": 140,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_127_nj0swktw2",
+      "date": "2025-10-07",
+      "name": "10.7 币安合约 18u",
+      "amount": 125,
+      "originalAmount": 125,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_124_okgj19fex",
+      "date": "2025-10-06",
+      "name": "10.6 bycard 568-252=315+140=455",
+      "amount": 455,
+      "originalAmount": 455,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_123_opk9pra96",
+      "date": "2025-10-05",
+      "name": "10.5 bypay 80u",
+      "amount": 568,
+      "originalAmount": 568,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_122_0rziuguge",
+      "date": "2025-10-02",
+      "name": "10.2 币安eden 30u",
+      "amount": 210,
+      "originalAmount": 210,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_119_7ezifklmi",
+      "date": "2025-09-28",
+      "name": "9.28 by过人脸分成40u",
+      "amount": 280,
+      "originalAmount": 280,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_120_ua20sbtho",
+      "date": "2025-09-28",
+      "name": "9.28 by过人脸分成35u",
+      "amount": 250,
+      "originalAmount": 250,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_121_6cpz1by3g",
+      "date": "2025-09-28",
+      "name": "9.28 by过人脸分成28u",
+      "amount": 200,
+      "originalAmount": 200,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_118_e3ebbhfxi",
+      "date": "2025-09-26",
+      "name": "9.26 by过人脸分成 180u",
+      "amount": 1280,
+      "originalAmount": 1280,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_117_u4m22nkok",
+      "date": "2025-09-24",
+      "name": "9.25  bycard邀请奖励40u",
+      "amount": 300,
+      "originalAmount": 300,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_116_k3dtjdzbf",
+      "date": "2025-09-23",
+      "name": "9.23  币安+gate返佣",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_115_ibidwn5eu",
+      "date": "2025-09-22",
+      "name": "9.22  币安积分带车100",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_114_72lytwk2o",
+      "date": "2025-09-21",
+      "name": "9.21  币安booster xny 33.5u",
+      "amount": 240,
+      "originalAmount": 240,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_113_5puzh554u",
+      "date": "2025-09-19",
+      "name": "9.18  by拼图奖励17u-65",
+      "amount": 95,
+      "originalAmount": 95,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_112_f0h2gs4f8",
+      "date": "2025-09-18",
+      "name": "9.18  bycard邀请奖励20u",
+      "amount": 140,
+      "originalAmount": 140,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_111_8noquyzo8",
+      "date": "2025-09-14",
+      "name": "9.14  bycard邀请奖励40u",
+      "amount": 280,
+      "originalAmount": 280,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_110_0sv70dpdf",
+      "date": "2025-09-12",
+      "name": "9.12  多平台返佣100",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_108_lxpqtq0kv",
+      "date": "2025-09-11",
+      "name": "9.11  欧意xlaunch 188 yolo",
+      "amount": 188,
+      "originalAmount": 188,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_109_kl5cldeyf",
+      "date": "2025-09-11",
+      "name": "9.11  币安booster holo 350",
+      "amount": 350,
+      "originalAmount": 350,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_106_d7a7k894c",
+      "date": "2025-09-10",
+      "name": "9.10  多平台返佣110",
+      "amount": 110,
+      "originalAmount": 110,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_107_2snrlvq4x",
+      "date": "2025-09-10",
+      "name": "9.10  欧意xlaunch188 g",
+      "amount": 188,
+      "originalAmount": 188,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_105_n4nm121e9",
+      "date": "2025-09-09",
+      "name": "9.9 gate 返佣 180",
+      "amount": 180,
+      "originalAmount": 180,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_104_ao0qukro6",
+      "date": "2025-09-08",
+      "name": "9.8 币安booster 20u",
+      "amount": 140,
+      "originalAmount": 140,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_103_7szvyj1ky",
+      "date": "2025-09-07",
+      "name": "9.7 gate 返佣 70",
+      "amount": 70,
+      "originalAmount": 70,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_102_cdelry2aw",
+      "date": "2025-09-06",
+      "name": "9.6 支付宝丰收节 105",
+      "amount": 105,
+      "originalAmount": 105,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_99_vty3xtosz",
+      "date": "2025-09-03",
+      "name": "9.2 币安somi空投48.58u",
+      "amount": 350,
+      "originalAmount": 350,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_100_arh77mrx6",
+      "date": "2025-09-03",
+      "name": "9.3 欧意xlaunch188 un",
+      "amount": 188,
+      "originalAmount": 188,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_101_7t5s72x5k",
+      "date": "2025-09-03",
+      "name": "9.3 gate 邀新 in 25u",
+      "amount": 175,
+      "originalAmount": 175,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_97_xp9prwqw7",
+      "date": "2025-09-02",
+      "name": "9.2 gate返佣70",
+      "amount": 70,
+      "originalAmount": 70,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_98_p28wpb7bn",
+      "date": "2025-09-02",
+      "name": "9.2 币安Q空投42.5u",
+      "amount": 300,
+      "originalAmount": 300,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_96_svx4lcko5",
+      "date": "2025-08-31",
+      "name": "8.31 抖音500",
+      "amount": 500,
+      "originalAmount": 500,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_95_dxzzbij0d",
+      "date": "2025-08-29",
+      "name": "8.29 欧易空投7u",
+      "amount": 50,
+      "originalAmount": 50,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_93_wyyo3iwtw",
+      "date": "2025-08-28",
+      "name": "8.28 gate返佣400",
+      "amount": 400,
+      "originalAmount": 400,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_94_0qovjm9f6",
+      "date": "2025-08-28",
+      "name": "8.28 币安积分带车 100",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_92_a2491jmb3",
+      "date": "2025-08-21",
+      "name": "8.22 闲鱼卖账号88",
+      "amount": 88,
+      "originalAmount": 88,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_89_82hyfud7h",
+      "date": "2025-08-20",
+      "name": "8.20 币安积分带车100",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_90_9gojxwy42",
+      "date": "2025-08-20",
+      "name": "8.20 闲鱼卖账号30",
+      "amount": 30,
+      "originalAmount": 30,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_91_7mt1xfur1",
+      "date": "2025-08-20",
+      "name": "8.20 币安225u补偿",
+      "amount": 1605,
+      "originalAmount": 1605,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_86_a9oqoeqxt",
+      "date": "2025-08-19",
+      "name": "8.19 gate邀新liora 80",
+      "amount": 80,
+      "originalAmount": 80,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_87_k8wnke91d",
+      "date": "2025-08-19",
+      "name": "8.19 gate返佣90",
+      "amount": 90,
+      "originalAmount": 90,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_88_46zbasw0t",
+      "date": "2025-08-19",
+      "name": "8.19 闲鱼卖账号50",
+      "amount": 50,
+      "originalAmount": 50,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_83_g4titro8q",
+      "date": "2025-08-18",
+      "name": "8.18 闲鱼卖账号 150",
+      "amount": 150,
+      "originalAmount": 150,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_84_vkgr9ckd7",
+      "date": "2025-08-18",
+      "name": "8.18 gate返佣18u",
+      "amount": 130,
+      "originalAmount": 130,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_85_n27x81bjy",
+      "date": "2025-08-18",
+      "name": "8.18 gate邀新wxtm",
+      "amount": 200,
+      "originalAmount": 200,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_81_yjggs79ti",
+      "date": "2025-08-16",
+      "name": "8.16 币安 public空投27.5u",
+      "amount": 200,
+      "originalAmount": 200,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_82_adcn5w9zw",
+      "date": "2025-08-16",
+      "name": "8.16 币安 milk空投34.8u",
+      "amount": 250,
+      "originalAmount": 250,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_72_69c5ffo5l",
+      "date": "2025-08-15",
+      "name": "8.15 gate返佣 100",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_73_i9ztz162t",
+      "date": "2025-08-15",
+      "name": "8.15 账号差价105+50+30+88=275",
+      "amount": 275,
+      "originalAmount": 275,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_74_uhw7q74al",
+      "date": "2025-08-15",
+      "name": "8.15 币安50u补偿",
+      "amount": 350,
+      "originalAmount": 350,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_75_w7qwzvzln",
+      "date": "2025-08-15",
+      "name": "8.15 币安积分带车 100",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_76_5no9b17y2",
+      "date": "2025-08-15",
+      "name": "退车费 ： ，，，，+nothing+北风+z，+无关风月+睿智+梦里+枫+成奕+g+旧东=3840",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_77_dbzilna4i",
+      "date": "2025-08-15",
+      "name": "账号-90",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_78_fn1duqg2q",
+      "date": "2025-08-15",
+      "name": "8.15 账号退80",
+      "amount": 80,
+      "originalAmount": 80,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_79_j6uc3cpmo",
+      "date": "2025-08-15",
+      "name": "8.15 gate邀新nero21 u",
+      "amount": 150,
+      "originalAmount": 150,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_80_jjd21a0s2",
+      "date": "2025-08-15",
+      "name": "8.15 by mt5车费",
+      "amount": 350,
+      "originalAmount": 350,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_68_ww7aehf5o",
+      "date": "2025-08-14",
+      "name": "8.14 by mt5车费388",
+      "amount": 388,
+      "originalAmount": 388,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_69_ptkwxrzv2",
+      "date": "2025-08-14",
+      "name": "8.14 by 账号差价400",
+      "amount": 400,
+      "originalAmount": 400,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_70_2g03e9563",
+      "date": "2025-08-14",
+      "name": "8.14 币安 ovl空投50u",
+      "amount": 360,
+      "originalAmount": 360,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_71_h7huwqhmr",
+      "date": "2025-08-14",
+      "name": "8.14 币安积分带车 100",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_67_wggozmqg9",
+      "date": "2025-08-13",
+      "name": "8.13 币安era活动",
+      "amount": 150,
+      "originalAmount": 150,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_64_67xkcfprl",
+      "date": "2025-08-12",
+      "name": "8.12 by mt5车费388*3+300*4",
+      "amount": 2364,
+      "originalAmount": 2364,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_65_8w712p1ut",
+      "date": "2025-08-12",
+      "name": "8.12 币安积分带车 1300",
+      "amount": 1300,
+      "originalAmount": 1300,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_66_355bsl5jm",
+      "date": "2025-08-12",
+      "name": "8.12 二级认证 45u 125",
+      "amount": 125,
+      "originalAmount": 125,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_59_m648e5cew",
+      "date": "2025-08-11",
+      "name": "8.11 by mt5投资对冲 27.5u200",
+      "amount": 200,
+      "originalAmount": 200,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_60_cg5i65gfi",
+      "date": "2025-08-11",
+      "name": "8.11 gate返佣100",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_61_mjc1bug2n",
+      "date": "2025-08-11",
+      "name": "8.11 by mt5车费388*10",
+      "amount": 2880,
+      "originalAmount": 2880,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_62_01o841cy2",
+      "date": "2025-08-11",
+      "name": "8.11 币安积分带车 88",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_63_8s9qoqyry",
+      "date": "2025-08-11",
+      "name": "8.11 by mt5投资对冲 24u",
+      "amount": 170,
+      "originalAmount": 170,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_58_sseqn4gqv",
+      "date": "2025-08-08",
+      "name": "8.8 gate返佣50",
+      "amount": 50,
+      "originalAmount": 50,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_57_v9uuql7c8",
+      "date": "2025-08-06",
+      "name": "8.5 gate返佣65",
+      "amount": 65,
+      "originalAmount": 65,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_56_1bza0cuag",
+      "date": "2025-08-05",
+      "name": "8.5 gate车费188",
+      "amount": 188,
+      "originalAmount": 188,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_55_1fcynt4m6",
+      "date": "2025-08-04",
+      "name": "8.4 by 代kyc 100",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_53_nlri3907g",
+      "date": "2025-08-01",
+      "name": "8.1 gate 邀新 taker26u",
+      "amount": 185,
+      "originalAmount": 185,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_54_mw2bconok",
+      "date": "2025-08-01",
+      "name": "8.1 gate 邀新 titan20u",
+      "amount": 140,
+      "originalAmount": 140,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_52_1rr38z6oh",
+      "date": "2025-07-31",
+      "name": "7.31 币安bnb抢购活动 24u",
+      "amount": 170,
+      "originalAmount": 170,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_51_hwds7vp2p",
+      "date": "2025-07-30",
+      "name": "7.30 by新人带项目 85",
+      "amount": 85,
+      "originalAmount": 85,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_50_4isenlrgg",
+      "date": "2025-07-24",
+      "name": "7.25 gate 邀新 acade 16u",
+      "amount": 120,
+      "originalAmount": 120,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_49_3q82a8toq",
+      "date": "2025-07-23",
+      "name": "7.23 币安booster空投奖励70",
+      "amount": 70,
+      "originalAmount": 70,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_48_hhzyaoa9o",
+      "date": "2025-07-21",
+      "name": "7.21 三合一项目车费 100",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_47_xecmdxamw",
+      "date": "2025-07-18",
+      "name": "7.18 pdd赔付50",
+      "amount": 50,
+      "originalAmount": 50,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_46_hp1m2ga7n",
+      "date": "2025-07-17",
+      "name": "7/17 视频号结账270",
+      "amount": 270,
+      "originalAmount": 270,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_45_740r3wgu3",
+      "date": "2025-07-08",
+      "name": "7.8 ibox 项目车费 720",
+      "amount": 720,
+      "originalAmount": 720,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_44_aux2or8e8",
+      "date": "2025-07-02",
+      "name": "7.2 币安 13周年活动 15u",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_43_hb46unrl3",
+      "date": "2025-06-16",
+      "name": "6.16 币安 soph 13u",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_42_s6g6tzs2i",
+      "date": "2025-06-11",
+      "name": "6.10 币安 交易者联盟竞赛 28u",
+      "amount": 200,
+      "originalAmount": 200,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_41_oirok4mbw",
+      "date": "2025-05-29",
+      "name": "5.29 币安 tge rdo",
+      "amount": 432,
+      "originalAmount": 432,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_40_r2i14lqlu",
+      "date": "2025-05-28",
+      "name": "5.28币安 alpha soph 115u",
+      "amount": 830,
+      "originalAmount": 830,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_38_rpit9kzla",
+      "date": "2025-05-12",
+      "name": "5.12 基于安卓的共享车位平台首款300 尾款500 成本200",
+      "amount": 300,
+      "originalAmount": 300,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_39_487a20fpm",
+      "date": "2025-05-12",
+      "name": "快递 188",
+      "amount": 188,
+      "originalAmount": 188,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_35_rpfsprie3",
+      "date": "2025-05-11",
+      "name": "课程文件代写100",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_36_aftjsihi1",
+      "date": "2025-05-11",
+      "name": "5.11游马鞍山小程序的设计与实现 首款800 退600",
+      "amount": 200,
+      "originalAmount": 200,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_37_antvtdi55",
+      "date": "2025-05-11",
+      "name": "5.7基于web的个性化新闻推荐系统的设计与实现尾款600 100成本",
+      "amount": 500,
+      "originalAmount": 500,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_34_tv6nwbhg0",
+      "date": "2025-05-10",
+      "name": "课程文件代写200",
+      "amount": 200,
+      "originalAmount": 200,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_32_hgs1m8v9g",
+      "date": "2025-05-09",
+      "name": "5.9红背包新人奖励25u",
+      "amount": 150,
+      "originalAmount": 150,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_33_yr751txxz",
+      "date": "2025-05-09",
+      "name": "课程文件代写150",
+      "amount": 150,
+      "originalAmount": 150,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_27_9awnyrdgr",
+      "date": "2025-05-08",
+      "name": "4.22 基于安卓的在线慕课学习系统1000 成本200",
+      "amount": 800,
+      "originalAmount": 800,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_31_75vescu9z",
+      "date": "2025-05-08",
+      "name": "5.8基于地图的摄像头天网系统首款1000 成本80 退600",
+      "amount": 320,
+      "originalAmount": 320,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_30_9p2ajvymw",
+      "date": "2025-05-07",
+      "name": "5.7基于web的个性化新闻推荐系统的设计与实现首款600",
+      "amount": 600,
+      "originalAmount": 600,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_29_cf9s823ls",
+      "date": "2025-05-05",
+      "name": "S7-1200的多部高楼层电梯控制系800 退200",
+      "amount": 600,
+      "originalAmount": 600,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_24_4rjdw8tbk",
+      "date": "2025-05-03",
+      "name": "4.28基于遗传算法的港口泊位分配系统 1200 成本150 退600",
+      "amount": 450,
+      "originalAmount": 450,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_28_ogw3x71fv",
+      "date": "2025-05-01",
+      "name": "4.2 pysyft框架房价预测尾款600 退200",
+      "amount": 400,
+      "originalAmount": 400,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_26_3uclbvjsj",
+      "date": "2025-04-30",
+      "name": "4.22  基于安卓的共享车位平台首款300",
+      "amount": 300,
+      "originalAmount": 300,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_23_ql0um33u1",
+      "date": "2025-04-28",
+      "name": "4.28遗传算法无人驾驶行车路径优化 1200全款 已付1200 退600",
+      "amount": 600,
+      "originalAmount": 600,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_25_qlr5i9zpu",
+      "date": "2025-04-28",
+      "name": "4.28面向社交网络的链路预测技术 1200 已付1200成本150 退600",
+      "amount": 450,
+      "originalAmount": 450,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_22_uam73tw4a",
+      "date": "2025-04-23",
+      "name": "4.28电线上晃动树枝检测尾款600 退200",
+      "amount": 400,
+      "originalAmount": 400,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_21_w5c18dlj1",
+      "date": "2025-04-22",
+      "name": "4.22 bybit 新人 -100",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_20_p32l1ecn4",
+      "date": "2025-04-08",
+      "name": "4.8 weex体验金20u（套14u）",
+      "amount": 100,
+      "originalAmount": 100,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_18_zee45xo2z",
+      "date": "2025-04-07",
+      "name": "4.7 币安新人合约活动 8u",
+      "amount": 58,
+      "originalAmount": 58,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_19_qa3tpydse",
+      "date": "2025-04-07",
+      "name": "4.7 币安投票活动 6u",
+      "amount": 44,
+      "originalAmount": 44,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_16_lol9g2azz",
+      "date": "2025-04-02",
+      "name": "4.2 bybit 新人",
+      "amount": 450,
+      "originalAmount": 450,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_17_c16a9etuv",
+      "date": "2025-04-02",
+      "name": "4.2 pysyft框架房价预测 成本30+80 +30 定金500",
+      "amount": 500,
+      "originalAmount": 500,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_14_6wm1jchu3",
+      "date": "2025-04-01",
+      "name": "4.1 matrixport 新人 20u",
+      "amount": 150,
+      "originalAmount": 150,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_15_nq37qxqdy",
+      "date": "2025-04-01",
+      "name": "4.1 币安独家tge (pump) 空投奖励 6u",
+      "amount": 44,
+      "originalAmount": 44,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_13_0d02ax0mu",
+      "date": "2025-03-29",
+      "name": "3.29 币安兑换活动 (空投BR) 8.5u",
+      "amount": 50,
+      "originalAmount": 50,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_12_43efv7n7l",
+      "date": "2025-03-28",
+      "name": "3.28 币安独家tge 27u(Parti) 空投奖励",
+      "amount": 200,
+      "originalAmount": 200,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_11_mmb69k724",
+      "date": "2025-03-27",
+      "name": "3.27 币安独家tge 17u(KILO)",
+      "amount": 120,
+      "originalAmount": 120,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_9_y55cfjcqd",
+      "date": "2025-03-25",
+      "name": "3.25 bybit card 拉新 40u",
+      "amount": 291,
+      "originalAmount": 291,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_10_h759xuyb8",
+      "date": "2025-03-25",
+      "name": "3.25 币安独家tge 70u(Parti)",
+      "amount": 510,
+      "originalAmount": 510,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_8_v5k7w4248",
+      "date": "2025-03-24",
+      "name": "3.24 bybit 活动 -220",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_7_nsygr1yir",
+      "date": "2025-03-20",
+      "name": "3.20 币安独家tge 200 (BR)",
+      "amount": 200,
+      "originalAmount": 200,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_6_nwvxmb9mn",
+      "date": "2025-03-07",
+      "name": "3.7 bitget 新人空投 625  成本损耗170  未发",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_1_24b75qiw9",
+      "date": "2025-02-20",
+      "name": "bybit小号新人空投 400 赚400",
+      "amount": 400,
+      "originalAmount": 400,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_5_kazh5v8ou",
+      "date": "2025-02-20",
+      "name": "2.20 BYBIT card  1433 投入成本损耗 589 赚 817+157=974",
+      "amount": 974,
+      "originalAmount": 974,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_4_praghdisl",
+      "date": "2025-01-29",
+      "name": "毕设yolo 400 成本100+50 +50赚250",
+      "amount": 250,
+      "originalAmount": 250,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_3_eqlfkw694",
+      "date": "2025-01-21",
+      "name": "毕设人脸门禁400  成本80 赚320",
+      "amount": 320,
+      "originalAmount": 320,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_0_dlet650kh",
+      "date": "2025-01-10",
+      "name": "bybit新人空投 1000 赚1000",
+      "amount": 1000,
+      "originalAmount": 1000,
+      "currency": "RMB"
+    },
+    {
+      "id": "1772176377812_2_k62vpgzcg",
+      "date": "2025-01-01",
+      "name": "毕设1.1 500  成本50 赚450",
+      "amount": 450,
+      "originalAmount": 450,
+      "currency": "RMB"
+    }
+  ],
+  "savings": 86356,
+  "expensePlans": [
+    {
+      "id": "1772194654710",
+      "date": "2026-04-10",
+      "name": "发薪8005",
+      "amount": 8005,
+      "originalAmount": 8005,
+      "currency": "RMB",
+      "expectedDate": "2026-04-10",
+      "completed": false,
+      "completedDate": null
+    },
+    {
+      "id": "1772194814041",
+      "date": "2026-04-09",
+      "name": "信用卡723.61+3月房租5076.62单周期2.19-3.19",
+      "amount": -5800.23,
+      "originalAmount": -5800.23,
+      "currency": "RMB",
+      "expectedDate": "2026-04-09",
+      "completed": false,
+      "completedDate": null
+    },
+    {
+      "id": "1773578207594",
+      "date": "2026-03-15",
+      "name": "闲鱼 88+358",
+      "amount": 445,
+      "originalAmount": 445,
+      "currency": "RMB",
+      "expectedDate": "2026-03-20",
+      "completed": true,
+      "completedDate": "2026-03-21"
+    },
+    {
+      "id": "1772176466328_30_w1xtcbzeb",
+      "date": "2026-03-09",
+      "name": "发薪6099+330+1700=8035",
+      "amount": 8035,
+      "originalAmount": 8035,
+      "currency": "RMB",
+      "expectedDate": "2026-03-10",
+      "completed": true,
+      "completedDate": "2026-03-10"
+    },
+    {
+      "id": "1772176466328_31_zwbyioc49",
+      "date": "2026-03-08",
+      "name": "信用卡3444+2月房租7529 账单周期1.19-2.19(11084)",
+      "amount": -11084,
+      "originalAmount": -11084,
+      "currency": "RMB",
+      "expectedDate": "2026-03-08",
+      "completed": true,
+      "completedDate": "2026-03-10"
+    },
+    {
+      "id": "1772869666740",
+      "date": "2026-03-07",
+      "name": "退税",
+      "amount": 338.31,
+      "originalAmount": 338.31,
+      "currency": "RMB",
+      "expectedDate": "2026-03-31",
+      "completed": false,
+      "completedDate": null
+    },
+    {
+      "id": "1772176466328_28_c3amsm6iw",
+      "date": "2026-02-10",
+      "name": "发薪6099+330+1700=8020",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2026-02-10",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_29_7mk3ie7ij",
+      "date": "2026-02-07",
+      "name": "信用卡130+1月房租9048 账单周期12.19-1.19（9178）",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2026-02-07",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_27_5kkuhcvhx",
+      "date": "2026-01-20",
+      "name": "公积金1650",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2026-01-20",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_25_r627jvbmr",
+      "date": "2026-01-09",
+      "name": "发薪6099+330+1700=8020",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2026-01-09",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_26_bu5jgevgz",
+      "date": "2026-01-04",
+      "name": "信用卡2565+12月房租5800 账单周期11.19-12.19（8365）",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2026-01-04",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_23_1v4poquuy",
+      "date": "2025-12-10",
+      "name": "发薪6099+330=6429",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-12-10",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_24_r389n6y58",
+      "date": "2025-12-08",
+      "name": "信用卡4498+11月房租6447 账单周期10.19-11.19（10945）",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-12-08",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_16_4b2utyuag",
+      "date": "2025-11-16",
+      "name": "淘宝500保证金",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-11-16",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_21_xsn1pyb1x",
+      "date": "2025-11-10",
+      "name": "发薪7000-900=6099",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-11-10",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_22_xjjln0qb3",
+      "date": "2025-11-08",
+      "name": "信用卡4503+10月房租4363 账单周期9.19-10.19（8866）",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-11-08",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_19_4l7bqdd2r",
+      "date": "2025-10-10",
+      "name": "发薪7000-900=6099",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-10-10",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_20_79ljsizxq",
+      "date": "2025-10-05",
+      "name": "信用卡4707+9月房租1491 账单周期8.19-9.19 （6760）",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-10-05",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_17_0ok0mdi7w",
+      "date": "2025-09-09",
+      "name": "发薪7000-900=6099",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-09-09",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_18_w7s5oolb6",
+      "date": "2025-09-06",
+      "name": "信用卡4621+8月房租1467 账单周期7.19-8.18（6098）",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-09-06",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_15_ph1cyfnp8",
+      "date": "2025-08-13",
+      "name": "租房补贴456月 1800",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-08-13",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_14_f9soj5eky",
+      "date": "2025-08-08",
+      "name": "信用卡还款1615 账单周期6.19-7.18",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-08-08",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_13_3zj0swmp0",
+      "date": "2025-08-01",
+      "name": "花呗还款金3000 -1300=1700",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-08-01",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_12_ilctczg23",
+      "date": "2025-07-29",
+      "name": "公积金 3196",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-07-29",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_7_a854k6ixm",
+      "date": "2025-07-18",
+      "name": "工资3768",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-07-18",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_9_tguxlmuik",
+      "date": "2025-07-07",
+      "name": "中信信用卡还款2283",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-07-07",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_10_28oiaqp5a",
+      "date": "2025-07-07",
+      "name": "中信信用卡还款160",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-07-07",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_8_jiud7uady",
+      "date": "2025-07-07",
+      "name": "浦发信用卡还款4378",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-07-07",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_11_f97tg14bg",
+      "date": "2025-07-07",
+      "name": "京东+美团还款400",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-07-07",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_5_10m7stgdz",
+      "date": "2025-06-27",
+      "name": "机票 750",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-06-27",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_6_hxiq7xn8n",
+      "date": "2025-06-27",
+      "name": "寄快递500",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-06-27",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_4_8ng325bex",
+      "date": "2025-06-27",
+      "name": "租房3200",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-06-27",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_1_drk2o7nmg",
+      "date": "2025-06-18",
+      "name": "花呗还款金2000 -2000=0",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-06-18",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_2_m6irlqx2w",
+      "date": "2025-06-18",
+      "name": "工资5500",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-06-18",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    },
+    {
+      "id": "1772176466328_3_ucbjerxuv",
+      "date": "2025-06-18",
+      "name": "信用卡还款4500",
+      "amount": 0,
+      "originalAmount": 0,
+      "currency": "RMB",
+      "expectedDate": "2025-06-18",
+      "completed": true,
+      "completedDate": "2026-02-27"
+    }
+  ],
+  "savingsHistory": [
+    {
+      "id": "1774087447409",
+      "date": "2026-03-21T10:04:07.409+00:00",
+      "amount": 86356,
+      "change": 153,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 86356,
+          "convertedAmount": 86356
+        }
+      ]
+    },
+    {
+      "id": "1773578093223",
+      "date": "2026-03-15T12:34:53.223+00:00",
+      "amount": 86203,
+      "change": 48,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 85903,
+          "convertedAmount": 85903
+        },
+        {
+          "currency": "RMB",
+          "originalAmount": 300,
+          "convertedAmount": 300
+        }
+      ]
+    },
+    {
+      "id": "1773370637850",
+      "date": "2026-03-13T02:57:17.85+00:00",
+      "amount": 86155,
+      "change": -3035,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 85855,
+          "convertedAmount": 85855
+        },
+        {
+          "currency": "RMB",
+          "originalAmount": 300,
+          "convertedAmount": 300
+        }
+      ]
+    },
+    {
+      "id": "1773134661750",
+      "date": "2026-03-10T09:24:21.75+00:00",
+      "amount": 89190,
+      "change": 182,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 89190,
+          "convertedAmount": 89190
+        }
+      ]
+    },
+    {
+      "id": "1773050094931",
+      "date": "2026-03-09T09:54:54.931+00:00",
+      "amount": 89008,
+      "change": -377,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 89008,
+          "convertedAmount": 89008
+        }
+      ]
+    },
+    {
+      "id": "1773049827585",
+      "date": "2026-03-09T09:50:27.585+00:00",
+      "amount": 89385,
+      "change": -8,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 89085,
+          "convertedAmount": 89085
+        },
+        {
+          "currency": "RMB",
+          "originalAmount": 300,
+          "convertedAmount": 300
+        }
+      ]
+    },
+    {
+      "id": "1772869498080",
+      "date": "2026-03-07T07:44:58.08+00:00",
+      "amount": 89393,
+      "change": -14.5,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 89093,
+          "convertedAmount": 89093
+        },
+        {
+          "currency": "RMB",
+          "originalAmount": 300,
+          "convertedAmount": 300
+        }
+      ]
+    },
+    {
+      "id": "1772371236864",
+      "date": "2026-03-01T13:20:36.864+00:00",
+      "amount": 89407.5,
+      "change": 159,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 85722,
+          "convertedAmount": 85722
+        },
+        {
+          "currency": "RMB",
+          "originalAmount": 3200,
+          "convertedAmount": 3200
+        },
+        {
+          "currency": "RMB",
+          "originalAmount": 300,
+          "convertedAmount": 300
+        },
+        {
+          "currency": "USD",
+          "originalAmount": 26.5,
+          "convertedAmount": 185.5
+        }
+      ]
+    },
+    {
+      "id": "1772371200956",
+      "date": "2026-03-01T13:20:00.956+00:00",
+      "amount": 89248.5,
+      "change": 3341,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 85722,
+          "convertedAmount": 85722
+        },
+        {
+          "currency": "RMB",
+          "originalAmount": 3200,
+          "convertedAmount": 3200
+        },
+        {
+          "currency": "RMB",
+          "originalAmount": 300,
+          "convertedAmount": 300
+        },
+        {
+          "currency": "RMB",
+          "originalAmount": 26.5,
+          "convertedAmount": 26.5
+        }
+      ]
+    },
+    {
+      "id": "1772371175050",
+      "date": "2026-03-01T13:19:35.05+00:00",
+      "amount": 85907.5,
+      "change": -3407.5,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 85722,
+          "convertedAmount": 85722
+        },
+        {
+          "currency": "USD",
+          "originalAmount": 26.5,
+          "convertedAmount": 185.5
+        }
+      ]
+    },
+    {
+      "id": "1772194595154",
+      "date": "2026-02-27T12:16:35.154+00:00",
+      "amount": 89315,
+      "change": 1,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 85815,
+          "convertedAmount": 85815
+        },
+        {
+          "currency": "RMB",
+          "originalAmount": 3500,
+          "convertedAmount": 3500
+        }
+      ]
+    },
+    {
+      "id": "1772176551077",
+      "date": "2026-02-27T07:15:51.077+00:00",
+      "amount": 89314,
+      "change": 89313,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 89314,
+          "convertedAmount": 89314
+        }
+      ]
+    },
+    {
+      "id": "1772176512310",
+      "date": "2026-02-27T07:15:12.31+00:00",
+      "amount": 1,
+      "change": -89313,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 1,
+          "convertedAmount": 1
+        }
+      ]
+    },
+    {
+      "id": "1772176488934",
+      "date": "2026-02-27T07:14:48.934+00:00",
+      "amount": 89314,
+      "change": 0,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 89314,
+          "convertedAmount": 89314
+        }
+      ]
+    },
+    {
+      "id": "1772176452526",
+      "date": "2026-02-27T07:14:12.526+00:00",
+      "amount": 89314,
+      "change": 89314,
+      "details": [
+        {
+          "currency": "RMB",
+          "originalAmount": 89314,
+          "convertedAmount": 89314
+        }
+      ]
+    }
+  ],
+  "memos": [],
+  "updateTime": "2026-03-25T01:07:08.719Z"
+}

@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>财务看板 - 项目配置向导</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #ff8fd8 0%, #5ab5ff 45%, #64f0c4 100%);
+            min-height: 100vh;
+            padding: 30px 15px;
+            line-height: 1.6;
+            color: #0f4c8a;
+        }
+
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(90, 185, 255, 0.35);
+
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, rgba(255, 143, 216, 0.92) 0%, rgba(90, 181, 255, 0.94) 50%, rgba(100, 240, 196, 0.92) 100%);
+            color: white;
+            padding: 35px 30px;
+            text-align: center;
+        }
+
+
+        .header h1 {
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .progress-bar {
+            display: flex;
+            justify-content: center;
+            padding: 25px 30px;
+            background: #f5f9ff;
+            border-bottom: 1px solid #8fd8ff;
+        }
+
+
+        .progress-step {
+            display: flex;
+            align-items: center;
+        }
+
+        .step-circle {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: #dff1ff;
+            color: #1c8fe0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .step-circle.active {
+            background: linear-gradient(135deg, #ff8fd8, #5ab5ff);
+            color: white;
+            box-shadow: 0 4px 15px rgba(90, 185, 255, 0.4);
+        }
+
+        .step-circle.completed {
+            background: #42d697;
+            color: white;
+        }
+
+        .step-line {
+            width: 60px;
+            height: 3px;
+            background: #dff1ff;
+            margin: 0 8px;
+            transition: all 0.3s ease;
+        }
+
+        .step-line.completed {
+            background: #42d697;
+        }
+
+
+        .step-label {
+            display: none;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .step-content {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .step-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .step-title {
+            font-size: 1.5rem;
+            color: #0f4c8a;
+            margin-bottom: 8px;
+        }
+
+
+        .step-desc {
+            color: #1ac6b5;
+            margin-bottom: 25px;
+        }
+
+
+        .instruction-card {
+            background: #f5f9ff;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid #5ab5ff;
+        }
+
+        .instruction-card h3 {
+            color: #5ab5ff;
+            margin-bottom: 12px;
+            font-size: 1rem;
+        }
+
+
+        .instruction-card ol {
+            margin-left: 20px;
+        }
+
+        .instruction-card li {
+            margin-bottom: 8px;
+            color: #0f4c8a;
+        }
+
+
+        .instruction-card a {
+            color: #6366f1;
+            text-decoration: none;
+        }
+
+        .instruction-card a:hover {
+            text-decoration: underline;
+        }
+
+        .code-block {
+            background: #0f4c8a;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 15px 0;
+        }
+
+        .code-header {
+            background: #1c8fe0;
+            padding: 10px 15px;
+            color: #dff1ff;
+            font-size: 0.85rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .copy-btn {
+            background: #5ab5ff;
+            color: white;
+            border: none;
+            padding: 5px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.8rem;
+            transition: all 0.2s ease;
+        }
+
+        .copy-btn:hover {
+            background: #4da3ff;
+        }
+
+        .copy-btn.success {
+            background: #42d697;
+        }
+
+        pre {
+            padding: 18px;
+            overflow-x: auto;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 12px;
+            line-height: 1.5;
+            color: #dff1ff;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            color: #374151;
+            margin-bottom: 6px;
+            font-size: 0.95rem;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #8fd8ff;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: #5ab5ff;
+            box-shadow: 0 0 0 3px rgba(90, 185, 255, 0.18);
+        }
+
+        .form-group input::placeholder {
+            color: #1c8fe0;
+        }
+
+
+        .hint {
+            font-size: 0.85rem;
+            color: #1c8fe0;
+            margin-top: 5px;
+        }
+
+
+        .warning-box {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-left: 4px solid #f59e0b;
+            padding: 15px 18px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        .warning-box h4 {
+            color: #d97706;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        .warning-box p, .warning-box li {
+            color: #92400e;
+            font-size: 0.9rem;
+        }
+
+        .warning-box ul {
+            margin-left: 18px;
+        }
+
+        .info-box {
+            background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+            border-left: 4px solid #3b82f6;
+            padding: 15px 18px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        .info-box h4 {
+            color: #1d4ed8;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        .info-box p, .info-box li {
+            color: #1e40af;
+            font-size: 0.9rem;
+        }
+
+        .success-box {
+            background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+            border-left: 4px solid #10b981;
+            padding: 15px 18px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        .success-box h4 {
+            color: #059669;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        .success-box p {
+            color: #065f46;
+            font-size: 0.9rem;
+        }
+
+        .error-box {
+            background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+            border-left: 4px solid #ef4444;
+            padding: 15px 18px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        .error-box h4 {
+            color: #dc2626;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        .error-box p {
+            color: #991b1b;
+            font-size: 0.9rem;
+        }
+
+        .test-section {
+            background: #f5f9ff;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+
+        .test-section h3 {
+            color: #374151;
+            margin-bottom: 15px;
+            font-size: 1rem;
+        }
+
+        .test-btn {
+            background: linear-gradient(135deg, #6366f1, #a855f7);
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .test-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+        }
+
+        .test-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .test-btn.loading {
+            background: #1c8fe0;
+        }
+
+
+        .test-result {
+            margin-top: 15px;
+            display: none;
+        }
+
+        .test-result.show {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .nav-buttons {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #8fd8ff;
+        }
+
+
+        .nav-btn {
+            padding: 12px 28px;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border: none;
+        }
+
+        .nav-btn.prev {
+            background: #f5f9ff;
+            color: #1c8fe0;
+        }
+
+        .nav-btn.prev:hover {
+            background: #dff1ff;
+        }
+
+        .nav-btn.next {
+            background: linear-gradient(135deg, #ff8fd8, #5ab5ff);
+            color: white;
+        }
+
+        .nav-btn.next:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(90, 185, 255, 0.32);
+        }
+
+
+        .nav-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none !important;
+        }
+
+        .table-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+            margin: 15px 0;
+        }
+
+        .table-item {
+            background: white;
+            padding: 10px 12px;
+            border-radius: 8px;
+            border: 1px solid #8fd8ff;
+            font-size: 0.9rem;
+        }
+
+
+        .table-item strong {
+            color: #6366f1;
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .table-item span {
+            color: #64748b;
+            font-size: 0.85rem;
+        }
+
+        .deploy-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .deploy-card {
+            background: white;
+            border: 2px solid #8fd8ff;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            transition: all 0.2s ease;
+        }
+
+
+        .deploy-card:hover {
+            border-color: #5ab5ff;
+            box-shadow: 0 4px 15px rgba(90, 185, 255, 0.2);
+        }
+
+
+        .deploy-card h4 {
+            color: #0f4c8a;
+            margin-bottom: 8px;
+        }
+
+
+        .deploy-card p {
+            color: #1ac6b5;
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+        }
+
+
+        .deploy-card a {
+            color: #5ab5ff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+
+        .checklist {
+            background: #f5f9ff;
+            border-radius: 10px;
+            padding: 15px 20px;
+            margin: 15px 0;
+        }
+
+
+        .checklist h4 {
+            color: #374151;
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+        }
+
+        .checklist ul {
+            list-style: none;
+        }
+
+        .checklist li {
+            padding: 5px 0;
+            color: #0f4c8a;
+            font-size: 0.9rem;
+        }
+
+
+        .checklist li::before {
+            content: '✓ ';
+            color: #10b981;
+            font-weight: bold;
+        }
+
+        .footer {
+            background: #f5f9ff;
+            padding: 20px 30px;
+            text-align: center;
+            border-top: 1px solid #8fd8ff;
+            color: #1c8fe0;
+            font-size: 0.9rem;
+        }
+
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 1.6rem;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .step-line {
+                width: 30px;
+            }
+
+            .step-circle {
+                width: 30px;
+                height: 30px;
+                font-size: 0.8rem;
+            }
+
+            pre {
+                font-size: 11px;
+                padding: 12px;
+            }
+
+            .nav-buttons {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .nav-btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 财务看板配置向导</h1>
+            <p>跟随步骤完成项目配置与部署</p>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress-step">
+                <div class="step-circle active" id="step-circle-1">1</div>
+            </div>
+            <div class="step-line" id="line-1"></div>
+            <div class="progress-step">
+                <div class="step-circle" id="step-circle-2">2</div>
+            </div>
+            <div class="step-line" id="line-2"></div>
+            <div class="progress-step">
+                <div class="step-circle" id="step-circle-3">3</div>
+            </div>
+            <div class="step-line" id="line-3"></div>
+            <div class="progress-step">
+                <div class="step-circle" id="step-circle-4">4</div>
+            </div>
+            <div class="step-line" id="line-4"></div>
+            <div class="progress-step">
+                <div class="step-circle" id="step-circle-5">5</div>
+            </div>
+        </div>
+
+        <div class="content">
+            <!-- Step 1: 创建项目 -->
+            <div class="step-content active" id="step-1">
+                <h2 class="step-title">Step 1: 创建 Supabase 项目</h2>
+                <p class="step-desc">首先需要在 Supabase 创建一个新项目来托管数据库</p>
+
+                <div class="instruction-card">
+                    <h3>操作步骤</h3>
+                    <ol>
+                        <li>访问 <a href="https://supabase.com" target="_blank">Supabase 官网</a> 并登录</li>
+                        <li>点击 <strong>New Project</strong> 创建新项目</li>
+                        <li>填写项目名称，设置数据库密码</li>
+                        <li>选择离你最近的区域（如 Singapore）</li>
+                        <li>点击 <strong>Create new project</strong> 开始创建</li>
+                        <li>等待约 2 分钟完成项目初始化</li>
+                    </ol>
+                </div>
+
+                <div class="warning-box">
+                    <h4>⚠️ 注意事项</h4>
+                    <ul>
+                        <li>数据库密码请妥善保存，后续无法查看</li>
+                        <li>选择距离近的区域可获得更好的访问速度</li>
+                        <li>免费套餐足够个人使用</li>
+                    </ul>
+                </div>
+
+                <div class="nav-buttons">
+                    <button class="nav-btn prev" disabled>上一步</button>
+                    <button class="nav-btn next" onclick="goToStep(2)">下一步</button>
+                </div>
+            </div>
+
+            <!-- Step 2: 执行SQL -->
+            <div class="step-content" id="step-2">
+                <h2 class="step-title">Step 2: 初始化数据库</h2>
+                <p class="step-desc">执行 SQL 脚本创建所需的数据表和策略</p>
+
+                <div class="instruction-card">
+                    <h3>操作步骤</h3>
+                    <ol>
+                        <li>在 Supabase 控制台点击左侧 <strong>SQL Editor</strong></li>
+                        <li>点击 <strong>New query</strong> 创建新查询</li>
+                        <li>复制下方的完整脚本，粘贴到编辑器</li>
+                        <li>点击右下角 <strong>Run</strong> 执行脚本</li>
+                    </ol>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span>personal_finance_schema.sql</span>
+                        <button class="copy-btn" onclick="copyCode()">复制代码</button>
+                    </div>
+                    <pre id="sqlCode">-- 创建项目收入表
+create table if not exists income_records (
+  id TEXT primary key,
+  date TEXT not null,
+  name TEXT not null,
+  amount DECIMAL(15, 2) not null,
+  original_amount DECIMAL(15, 2),
+  currency TEXT default 'RMB',
+  user_id TEXT default 'default',
+  created_at timestamp with time zone default NOW(),
+  updated_at timestamp with time zone default NOW()
+);
+
+-- 创建花销规划表
+create table if not exists expense_plans (
+  id TEXT primary key,
+  date TEXT not null,
+  name TEXT not null,
+  amount DECIMAL(15, 2) not null,
+  original_amount DECIMAL(15, 2),
+  currency TEXT default 'RMB',
+  expected_date TEXT,
+  completed BOOLEAN default false,
+  completed_date TEXT,
+  user_id TEXT default 'default',
+  created_at timestamp with time zone default NOW(),
+  updated_at timestamp with time zone default NOW()
+);
+
+-- 创建存款历史表
+create table if not exists savings_history (
+  id TEXT primary key,
+  date timestamp with time zone not null,
+  amount DECIMAL(15, 2) not null,
+  change DECIMAL(15, 2),
+  details JSONB,
+  user_id TEXT default 'default',
+  created_at timestamp with time zone default NOW()
+);
+
+-- 创建备忘录表
+create table if not exists memos (
+  id TEXT primary key,
+  content TEXT not null,
+  tags text[],
+  created_at timestamp with time zone default NOW(),
+  updated_at timestamp with time zone default NOW(),
+  user_id TEXT default 'default'
+);
+
+-- 创建用户设置表(存储当前存款和背景)
+create table if not exists user_settings (
+  user_id TEXT primary key default 'default',
+  savings DECIMAL(15, 2) default 0,
+  background_image TEXT,
+  has_custom_bg BOOLEAN default false,
+  updated_at timestamp with time zone default NOW()
+);
+
+-- 创建索引以优化查询
+create index IF not exists idx_income_date on income_records (date desc);
+create index IF not exists idx_expense_date on expense_plans (date desc);
+create index IF not exists idx_savings_date on savings_history (date desc);
+create index IF not exists idx_memo_updated on memos (updated_at desc);
+
+-- 启用行级安全策略(RLS)
+alter table income_records ENABLE row LEVEL SECURITY;
+alter table expense_plans ENABLE row LEVEL SECURITY;
+alter table savings_history ENABLE row LEVEL SECURITY;
+alter table memos ENABLE row LEVEL SECURITY;
+alter table user_settings ENABLE row LEVEL SECURITY;
+
+-- 允许匿名访问(生产环境建议使用认证)
+create policy "Allow anonymous access to income_records" on income_records for all using (true);
+create policy "Allow anonymous access to expense_plans" on expense_plans for all using (true);
+create policy "Allow anonymous access to savings_history" on savings_history for all using (true);
+create policy "Allow anonymous access to memos" on memos for all using (true);
+create policy "Allow anonymous access to user_settings" on user_settings for all using (true);</pre>
+                </div>
+
+                <div class="info-box">
+                    <h4>📋 将创建以下数据表</h4>
+                    <div class="table-grid">
+                        <div class="table-item"><strong>income_records</strong><span>项目收入</span></div>
+                        <div class="table-item"><strong>expense_plans</strong><span>花销规划</span></div>
+                        <div class="table-item"><strong>savings_history</strong><span>存款历史</span></div>
+                        <div class="table-item"><strong>memos</strong><span>备忘录</span></div>
+                        <div class="table-item"><strong>user_settings</strong><span>用户设置</span></div>
+                    </div>
+                </div>
+
+                <div class="warning-box">
+                    <h4>⚠️ 安全提示</h4>
+                    <p>当前 RLS 策略允许匿名访问，适用于个人演示。生产环境请配置用户认证。</p>
+                </div>
+
+                <div class="nav-buttons">
+                    <button class="nav-btn prev" onclick="goToStep(1)">上一步</button>
+                    <button class="nav-btn next" onclick="goToStep(3)">下一步</button>
+                </div>
+            </div>
+
+            <!-- Step 3: 配置项目 -->
+            <div class="step-content" id="step-3">
+                <h2 class="step-title">Step 3: 配置项目连接</h2>
+                <p class="step-desc">获取 Supabase 配置信息并填入项目</p>
+
+                <div class="instruction-card">
+                    <h3>获取配置信息</h3>
+                    <ol>
+                        <li>在 Supabase 控制台点击 <strong>Settings</strong> → <strong>API</strong></li>
+                        <li>找到 <strong>Project URL</strong>，点击复制</li>
+                        <li>找到 <strong>Project API keys</strong> 下的 <strong>anon public</strong>，点击复制</li>
+                    </ol>
+                </div>
+
+                <div class="form-group">
+                    <label>Project URL</label>
+                    <input type="text" id="supabaseUrl" placeholder="https://xxxxxxxx.supabase.co">
+                    <p class="hint">例如：https://abcdefghijklmnop.supabase.co</p>
+                </div>
+
+                <div class="form-group">
+                    <label>Anon Public Key</label>
+                    <input type="text" id="supabaseKey" placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...">
+                    <p class="hint">一串很长的字符串，以 eyJ 开头</p>
+                </div>
+
+                <div class="info-box">
+                    <h4>📝 配置文件修改</h4>
+                    <p>打开项目中的 <code>app.js</code>，找到以下代码并替换：</p>
+                    <pre style="background: #0f4c8a; padding: 12px; border-radius: 8px; margin-top: 10px; color: #dff1ff; font-size: 12px;">const SUPABASE_URL = '<span id="urlPreview">你的Project URL</span>';
+const SUPABASE_ANON_KEY = '<span id="keyPreview">你的Anon Key</span>';</pre>
+
+                </div>
+
+                <div class="nav-buttons">
+                    <button class="nav-btn prev" onclick="goToStep(2)">上一步</button>
+                    <button class="nav-btn next" onclick="goToStep(4)">下一步</button>
+                </div>
+            </div>
+
+            <!-- Step 4: 测试连接 -->
+            <div class="step-content" id="step-4">
+                <h2 class="step-title">Step 4: 测试数据库连接</h2>
+                <p class="step-desc">验证配置是否正确，确保数据库可以正常访问</p>
+
+                <div class="test-section">
+                    <h3>连接测试</h3>
+                    <p style="color: #1ac6b5; margin-bottom: 15px;">点击按钮测试数据库连接，确保上述配置正确无误</p>
+
+                    <button class="test-btn" id="testBtn" onclick="testConnection()">
+                        <span id="testBtnText">🔍 测试连接</span>
+                    </button>
+                    <div class="test-result" id="testResult"></div>
+                </div>
+
+                <div class="info-box" id="nextStepHint" style="display: none;">
+                    <h4>✅ 测试通过！</h4>
+                    <p>数据库连接成功，可以进入下一步进行部署。</p>
+                </div>
+
+                <div class="warning-box" id="errorHint" style="display: none;">
+                    <h4>❌ 连接失败</h4>
+                    <p id="errorMsg">请检查 URL 和 Key 是否正确复制，确保没有多余的空格。</p>
+                </div>
+
+                <div class="nav-buttons">
+                    <button class="nav-btn prev" onclick="goToStep(3)">上一步</button>
+                    <button class="nav-btn next" id="nextBtn" onclick="goToStep(5)" disabled>下一步</button>
+                </div>
+            </div>
+
+            <!-- Step 5: 部署上线 -->
+            <div class="step-content" id="step-5">
+                <h2 class="step-title">Step 5: 部署上线</h2>
+                <p class="step-desc">选择托管平台，将项目部署到线上</p>
+
+                <div class="deploy-options">
+                    <div class="deploy-card">
+                        <h4>Vercel</h4>
+                        <p>简单易用，自动部署</p>
+                        <a href="https://vercel.com" target="_blank">前往部署 →</a>
+                    </div>
+                    <div class="deploy-card">
+                        <h4>Netlify</h4>
+                        <p>拖拽上传即可</p>
+                        <a href="https://netlify.com" target="_blank">前往部署 →</a>
+                    </div>
+                    <div class="deploy-card">
+                        <h4>GitHub Pages</h4>
+                        <p>免费，适合开源</p>
+                        <a href="https://pages.github.com" target="_blank">前往部署 →</a>
+                    </div>
+                    <div class="deploy-card">
+                        <h4>Cloudflare Pages</h4>
+                        <p>全球 CDN 加速</p>
+                        <a href="https://pages.cloudflare.com" target="_blank">前往部署 →</a>
+                    </div>
+                </div>
+
+                <div class="instruction-card">
+                    <h3>快速部署（以 Netlify 为例）</h3>
+                    <ol>
+                        <li>登录 Netlify，进入 <strong>Sites</strong> 页面</li>
+                        <li>将整个项目文件夹拖拽到上传区域</li>
+                        <li>等待上传完成，自动获得访问链接</li>
+                        <li>打开链接验证功能是否正常</li>
+                    </ol>
+                </div>
+
+                <div class="checklist">
+                    <h4>✅ 部署完成检查清单</h4>
+                    <ul>
+                        <li>页面可以正常访问</li>
+                        <li>能够添加收入/花销记录</li>
+                        <li>刷新页面数据不丢失</li>
+                        <li>背景图片上传功能正常</li>
+                        <li>多设备访问数据同步</li>
+                    </ul>
+                </div>
+
+                <div class="success-box">
+                    <h4>🎉 恭喜！</h4>
+                    <p>如果以上检查都通过，说明部署成功！现在你可以开始使用财务看板了。</p>
+                </div>
+
+                <div class="nav-buttons">
+                    <button class="nav-btn prev" onclick="goToStep(4)">上一步</button>
+                    <button class="nav-btn next" onclick="finish()" style="background: #10b981;">完成配置</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            财务看板 - 基于 Supabase 构建
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script>
+        let currentStep = 1;
+
+        function goToStep(step) {
+            // 保存配置预览
+            if (currentStep === 3) {
+                const url = document.getElementById('supabaseUrl').value.trim();
+                const key = document.getElementById('supabaseKey').value.trim();
+                if (url) document.getElementById('urlPreview').textContent = url;
+                if (key) document.getElementById('keyPreview').textContent = key.substring(0, 30) + '...';
+            }
+
+            // 更新步骤
+            document.querySelectorAll('.step-content').forEach(el => el.classList.remove('active'));
+            document.getElementById(`step-${step}`).classList.add('active');
+
+            // 更新进度条
+            for (let i = 1; i <= 5; i++) {
+                const circle = document.getElementById(`step-circle-${i}`);
+                const line = document.getElementById(`line-${i-1}`);
+                
+                circle.classList.remove('active', 'completed');
+                if (i < step) {
+                    circle.classList.add('completed');
+                    circle.innerHTML = '✓';
+                } else if (i === step) {
+                    circle.classList.add('active');
+                    circle.innerHTML = i;
+                } else {
+                    circle.innerHTML = i;
+                }
+
+                if (line) {
+                    line.classList.toggle('completed', i < step);
+                }
+            }
+
+            currentStep = step;
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function copyCode() {
+            const code = document.getElementById('sqlCode').innerText;
+            navigator.clipboard.writeText(code).then(() => {
+                const btn = document.querySelector('.copy-btn');
+                btn.textContent = '已复制!';
+                btn.classList.add('success');
+                setTimeout(() => {
+                    btn.textContent = '复制代码';
+                    btn.classList.remove('success');
+                }, 2000);
+            });
+        }
+
+        async function testConnection() {
+            const url = document.getElementById('supabaseUrl').value.trim();
+            const key = document.getElementById('supabaseKey').value.trim();
+            const btn = document.getElementById('testBtn');
+            const btnText = document.getElementById('testBtnText');
+            const result = document.getElementById('testResult');
+            const nextBtn = document.getElementById('nextBtn');
+            const nextHint = document.getElementById('nextStepHint');
+            const errorHint = document.getElementById('errorHint');
+
+            // 验证输入
+            if (!url || !key) {
+                result.innerHTML = '<div class="error-box"><h4>❌ 请填写完整配置</h4><p>URL 和 Key 都不能为空</p></div>';
+                result.classList.add('show');
+                return;
+            }
+
+            if (!url.startsWith('https://') || !url.includes('.supabase.co')) {
+                result.innerHTML = '<div class="error-box"><h4>❌ URL 格式错误</h4><p>URL 应该以 https:// 开头，以 .supabase.co 结尾</p></div>';
+                result.classList.add('show');
+                return;
+            }
+
+            // 开始测试
+            btn.disabled = true;
+            btn.classList.add('loading');
+            btnText.textContent = '测试中...';
+            result.classList.remove('show');
+            nextHint.style.display = 'none';
+            errorHint.style.display = 'none';
+
+            try {
+                const { createClient } = window.supabase;
+                const supabase = createClient(url, key);
+
+                // 测试查询
+                const { data, error } = await supabase
+                    .from('user_settings')
+                    .select('user_id')
+                    .limit(1);
+
+                if (error) {
+                    throw error;
+                }
+
+                // 成功
+                result.innerHTML = `
+                    <div class="success-box">
+                        <h4>✅ 连接成功！</h4>
+                        <p>数据库连接正常，已成功读取 user_settings 表</p>
+                    </div>
+                `;
+                result.classList.add('show');
+                nextHint.style.display = 'block';
+                nextBtn.disabled = false;
+
+            } catch (err) {
+                // 失败
+                let errorMsg = '连接失败，请检查配置是否正确';
+                
+                if (err.message) {
+                    if (err.message.includes('Failed to fetch')) {
+                        errorMsg = '无法连接到服务器，请检查 URL 是否正确';
+                    } else if (err.message.includes('Invalid API key')) {
+                        errorMsg = 'API Key 无效，请检查是否正确复制';
+                    } else if (err.message.includes('does not exist')) {
+                        errorMsg = '数据表不存在，请确认已执行 Step 2 的 SQL 脚本';
+                    } else {
+                        errorMsg = err.message;
+                    }
+                }
+
+                result.innerHTML = `
+                    <div class="error-box">
+                        <h4>❌ 连接失败</h4>
+                        <p>${errorMsg}</p>
+                    </div>
+                `;
+                result.classList.add('show');
+                errorHint.style.display = 'block';
+                document.getElementById('errorMsg').textContent = errorMsg;
+            }
+
+            btn.disabled = false;
+            btn.classList.remove('loading');
+            btnText.textContent = '🔍 测试连接';
+        }
+
+        function finish() {
+            alert('🎉 配置完成！现在你可以打开 index.html 开始使用财务看板了。');
+        }
+
+        // 实时更新配置预览
+        document.getElementById('supabaseUrl').addEventListener('input', function() {
+            const val = this.value.trim();
+            document.getElementById('urlPreview').textContent = val || '你的Project URL';
+        });
+
+        document.getElementById('supabaseKey').addEventListener('input', function() {
+            const val = this.value.trim();
+            document.getElementById('keyPreview').textContent = val ? val.substring(0, 30) + '...' : '你的Anon Key';
+        });
+    </script>
+</body>
+</html>

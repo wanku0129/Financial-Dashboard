@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>财务看板</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-buttons-row">
+                <button class="btn-export" onclick="exportData()" title="导出数据">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                </button>
+                <button class="btn-memo" onclick="openMemoModal()" title="备忘录">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                </button>
+                <button class="btn-bg-upload" onclick="uploadBackground()" title="上传背景图">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                        <polyline points="21 15 16 10 5 21"></polyline>
+                    </svg>
+                </button>
+                <button class="btn-bg-reset" onclick="resetBackground()" title="还原默认背景">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                        <path d="M3 3v5h5"></path>
+                    </svg>
+                </button>
+                <button class="btn-backup" onclick="saveDataToFile()" title="备份数据">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+                        <polyline points="17 21 17 13 7 13"></polyline>
+                        <polyline points="7 3 7 8 12 8"></polyline>
+                    </svg>
+                </button>
+                <button class="btn-import" onclick="importData()" title="导入数据">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                </button>
+                <input type="file" id="bgUpload" accept="image/*" style="display: none;" onchange="handleBgUpload(event)">
+                <input type="file" id="dataImport" accept=".json" style="display: none;" onchange="handleDataImport(event)">
+            </div>
+            <h1 id="headerTitle" onclick="handleHeaderClick()" style="cursor: pointer;">💰 财务看板</h1>
+        </div>
+
+        <!-- 主标签页导航 -->
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="dashboard">📊 仪表板</button>
+            <button class="tab-btn" data-tab="income">💵 项目收入</button>
+            <button class="tab-btn" data-tab="savings">💎 存款管理</button>
+            <button class="tab-btn" data-tab="planning">📅 花销规划</button>
+        </div>
+
+        <!-- 仪表板 -->
+        <div class="tab-content active" id="dashboard">
+            <div class="dashboard-cards">
+                <div class="card metric-card">
+                    <h3>项目收入总和</h3>
+                    <div class="metric-value" id="totalIncome">¥0</div>
+                    <div class="metric-label">累计项目收入</div>
+                </div>
+                <div class="card metric-card">
+                    <h3>当前存款</h3>
+                    <div class="metric-value" id="currentSavings">¥0</div>
+                    <div class="metric-label">现在存款余额</div>
+                </div>
+                <div class="card metric-card">
+                    <h3>预计存款</h3>
+                    <div class="metric-value" id="projectedSavings">¥0</div>
+                    <div class="metric-label">规划预计余额</div>
+                </div>
+                <div class="card metric-card">
+                    <h3>最近花销倒计时</h3>
+                    <div class="metric-value" id="nextExpenseCountdown">-</div>
+                    <div class="metric-label">下次更新倒计时</div>
+                </div>
+                <div class="card metric-card">
+                    <h3>最晚花销倒计时</h3>
+                    <div class="metric-value" id="lastExpenseCountdown">-</div>
+                    <div class="metric-label">最迟更新倒计时</div>
+                </div>
+            </div>
+
+            <div class="card chart-card">
+                <h3>📈 项目利润曲线</h3>
+                <canvas id="profitChart"></canvas>
+            </div>
+        </div>
+
+        <!-- 项目收入 -->
+        <div class="tab-content" id="income">
+            <div class="card">
+                <h3>添加/编辑项目收入</h3>
+                <input type="hidden" id="incomeId">
+                <div class="form-group">
+                    <label>时间：</label>
+                    <input type="date" id="incomeDate">
+                </div>
+                <div class="form-group">
+                    <label>项目名称：</label>
+                    <input type="text" id="incomeName" placeholder="请输入项目名称">
+                </div>
+                <div class="form-group form-group-inline">
+                    <label>金额：</label>
+                    <div class="input-group">
+                        <input type="number" id="incomeAmount" placeholder="请输入金额" step="0.01">
+                        <select id="incomeCurrency">
+                            <option value="RMB">RMB</option>
+                            <option value="USD">USD</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group buttons-row">
+                    <div class="left-buttons">
+                        <button class="btn btn-primary" onclick="saveIncome()">保存</button>
+                        <button class="btn btn-secondary" onclick="clearIncomeForm()">清空</button>
+                    </div>
+                    <div class="batch-button-wrapper">
+                        <button class="btn-batch" onclick="toggleIncomeBatch()" title="批量导入">📥</button>
+                    </div>
+                </div>
+                <div id="incomeBatchForm" style="display: none; margin-top: 15px;">
+                    <p style="color: #1c8fe0; font-size: 13px; margin-bottom: 10px;">格式：日期,项目名称,金额（每行一条记录）</p>
+
+                    <div class="form-group">
+                        <label>批量导入：</label>
+                        <textarea id="incomeBatchData" placeholder="示例：
+2025-01-15,项目A,1000
+2025-01-20,项目B,2000
+2025-02-01,项目C,1500" rows="5" style="width: 100%; padding: 10px; border: 1px solid #8fd8ff; border-radius: 5px; font-family: monospace;"></textarea>
+
+                    </div>
+                    <button class="btn btn-primary" onclick="importIncomeBatch()">批量导入</button>
+                    <button class="btn btn-secondary" onclick="toggleIncomeBatch()">取消</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>项目收入列表</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>时间</th>
+                                <th>项目名称</th>
+                                <th>金额</th>
+                                <th>操作</th>
+                            </tr>
+                        </thead>
+                        <tbody id="incomeList"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- 存款管理 -->
+        <div class="tab-content" id="savings">
+            <div class="card">
+                <h3>设置存款</h3>
+                <div class="form-group">
+                    <label>当前存款金额：</label>
+                </div>
+                <div id="savingsInputsContainer" style="margin-bottom: 15px;">
+                </div>
+                <div class="form-group savings-buttons-row">
+                    <button class="btn btn-secondary" onclick="addSavingsInput()">+ 添加金额</button>
+                    <button class="btn btn-primary" onclick="saveSavings()">保存</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>存款历史记录</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>更新时间</th>
+                                <th>存款金额</th>
+                                <th>变动</th>
+                            </tr>
+                        </thead>
+                        <tbody id="savingsList"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- 花销规划 -->
+        <div class="tab-content" id="planning">
+            <div class="card">
+                <h3>添加/编辑花销规划</h3>
+                <input type="hidden" id="planId">
+                <div class="form-group">
+                    <label>时间：</label>
+                    <input type="date" id="planDate" max="9999-12-31">
+                </div>
+                <div class="form-group">
+                    <label>项目名称：</label>
+                    <input type="text" id="planName" placeholder="请输入项目名称">
+                </div>
+                <div class="form-group form-group-inline">
+                    <label>金额：</label>
+                    <div class="input-group">
+                        <input type="number" id="planAmount" placeholder="正数代表收入，负数代表支出" step="0.01">
+                        <select id="planCurrency">
+                            <option value="RMB">RMB</option>
+                            <option value="UFSD">USD</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>预期时间：</label>
+                    <input type="date" id="planExpectedDate" placeholder="yyyy/mm/dd" max="9999-12-31">
+                </div>
+                <div class="form-group buttons-row">
+                    <div class="left-buttons">
+                        <button class="btn btn-primary" onclick="savePlan()">保存</button>
+                        <button class="btn btn-secondary" onclick="clearPlanForm()">清空</button>
+                    </div>
+                    <div class="batch-button-wrapper">
+                        <button class="btn-batch" onclick="togglePlanBatch()" title="批量导入">📥</button>
+                    </div>
+                </div>
+                <div id="planBatchForm" style="display: none; margin-top: 15px;">
+                    <p style="color: #1c8fe0; font-size: 13px; margin-bottom: 10px;">格式：日期,项目名称,金额,预期时间</p>
+
+                    <div class="form-group">
+                        <label>批量导入：</label>
+                        <textarea id="planBatchData" placeholder="示例：
+2025-01-15,购物A,-500,2025-01-20
+2025-01-20,购物B,-300,2025-01-25
+2025-02-01,理财收入,1000" rows="5" style="width: 100%; padding: 10px; border: 1px solid #8fd8ff; border-radius: 5px; font-family: monospace;"></textarea>
+
+                    </div>
+                    <button class="btn btn-primary" onclick="importPlanBatch()">批量导入</button>
+                    <button class="btn btn-secondary" onclick="togglePlanBatch()">取消</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>花销规划列表</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>时间</th>
+                                <th>项目名称</th>
+                                <th>金额</th>
+                                <th>预期时间</th>
+                                <th>操作</th>
+                            </tr>
+                        </thead>
+                        <tbody id="planList"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 备忘录弹窗 -->
+    <div id="memoModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>📝 备忘录</h2>
+                <button class="modal-close" onclick="closeMemoModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="memo-form">
+                    <input type="hidden" id="memoId">
+                    <div class="form-group">
+                        <label>内容：</label>
+                        <input type="text" id="memoContent" placeholder="输入网址、文本、数字、电话号等">
+                    </div>
+                    <div class="form-group">
+                        <label>标签：</label>
+                        <input type="text" id="memoTags" placeholder="多个标签用逗号分隔,如: 工作,重要">
+                    </div>
+                    <div class="form-group buttons-row">
+                        <button class="btn btn-primary" onclick="saveMemo()">保存</button>
+                        <button class="btn btn-secondary" onclick="clearMemoForm()">清空</button>
+                    </div>
+                </div>
+
+                <div class="memo-controls">
+                    <button class="btn btn-primary btn-small" onclick="renderMemoList('time')">按时间排序</button>
+                    <button class="btn btn-primary btn-small" onclick="renderMemoList('tag')">按标签分组</button>
+                </div>
+
+                <div class="memo-list" id="memoList"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="app.js"></script>
+</body>
+</html>
